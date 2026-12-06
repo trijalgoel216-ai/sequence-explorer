@@ -146,4 +146,4 @@ I used an AI tutor (Claude) to explain concepts, set exercises and review my cod
 
 - The gene sequences come from NCBI, a public database.
 - The codon table is the standard genetic code. It was provided to me, not written by me.
-- This is a learning project, built step by step with an AI tutor (Claude). I wrote the first versions of gc_content and reverse_complement myself; the rest was built together, with Claude explaining concepts, setting exercises, reviewing my code and writing some parts with me. I am rewriting gc_content, reverse_complement and count_bases from memory to check that I understand them, and a fuller “How this was built” section will follow.
+- This is a learning project, built step by step with an AI tutor (Claude). Claude explained the concepts, set the exercises, and reviewed my code and pointed out my mistakes. I wrote the functions and the tests myself, one step at a time. The codon table was provided to me, not written by me.
