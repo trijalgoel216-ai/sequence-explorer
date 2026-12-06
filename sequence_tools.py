@@ -28,9 +28,9 @@ def complement(seq):
 def reverse_complement(seq):
     seq = seq.upper()
     result = ""
-    for letter in seq:
+    for letter in reversed(seq):
         if letter in PAIRS:
-            result = PAIRS[letter] + result
+            result = result + PAIRS[letter]
         else:
             raise ValueError(f"Invalid DNA letter: {letter}")
     return result
@@ -80,13 +80,12 @@ def count_bases(seq):
     return bases
 
 def orf_from(dna, start):
-    dna = dna.upper()
-    start_codon = dna[start:start+3]
+    start_codon = dna[start:start+3].upper()
     if start_codon != "ATG":
         return None
     protein = ""
     for j in range(start, len(dna), 3):
-        codon_orf = dna[j:j+3]
+        codon_orf = dna[j:j+3].upper()
         if len(codon_orf) < 3:
             return None
         codon_acid = codon_table[codon_orf]
